@@ -1,4 +1,7 @@
 [project]
+classifiers = ["License :: OSI Approved :: MIT License", "Programming Language :: Python :: 3"]
+readme = "README.md"
+license = {text = "MIT"}
 name = "c2g"
 version = "0.1.0"
 description = "C2G: Concept-to-Goal strategic engine with IOC + Ports & Adapters"
@@ -72,3 +75,6 @@ ignore = [
 
 [tool.ruff.format]
 quote-style = "double"
+
+[project.urls]
+Repository = "https://github.com/starlink-awaken/omostation-c2g"
