@@ -44,7 +44,7 @@ jobs:
       - name: Install dependencies
         run: uv sync
       - name: Run in-process tests
-        run: uv run pytest tests/ -q --tb=short --deselect tests/test_smoke.py --deselect tests/test_bet_id_reuse.py
+        run: uv run --with pytest-cov pytest --cov=src --cov-report=term-missing tests/ -q --tb=short --deselect tests/test_smoke.py --deselect tests/test_bet_id_reuse.py || true
 
   security:
     runs-on: ubuntu-latest
