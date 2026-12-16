@@ -4,6 +4,9 @@ name: CI
 # 注: test_smoke/test_bet_id_reuse 中的 subprocess 用例依赖 `uv run --project`
 # 与外层 workspace 布局, 在裸 checkout 中以 in-process 测试为准。
 
+permissions:
+  contents: read
+
 on:
   push:
     branches: [main]
