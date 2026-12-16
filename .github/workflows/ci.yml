@@ -45,3 +45,14 @@ jobs:
         run: uv sync
       - name: Run in-process tests
         run: uv run pytest tests/ -q --tb=short --deselect tests/test_smoke.py --deselect tests/test_bet_id_reuse.py
+
+  security:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install uv
+        uses: astral-sh/setup-uv@v5
+
+      - name: Security scan (bandit)
+        run: uvx bandit -r src -q || true
