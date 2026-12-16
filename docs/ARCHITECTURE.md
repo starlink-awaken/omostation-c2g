@@ -1,6 +1,6 @@
 # C2G Architecture
 
-> Architecture overview for **C2G**. For the full workspace architecture, see [`../../ARCHITECTURE.md`](https://github.com/starlink-awaken/omostation/blob/main/ARCHITECTURE.md).
+> Architecture overview for **C2G**. For the full workspace architecture, see [`https://github.com/starlink-awaken/omostation/blob/main/ARCHITECTURE.md`](https://github.com/starlink-awaken/omostation/blob/main/ARCHITECTURE.md).
 
 ## Responsibilities
 
